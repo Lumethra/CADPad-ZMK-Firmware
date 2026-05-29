@@ -18,3 +18,7 @@
 #     artifact-name: corne_left_with_studio
 #
 ---
+include:
+  - board: nice_nanov2
+    shield: cadpad
+    artifact-name: cadpad-nice_nanov2-zmk
