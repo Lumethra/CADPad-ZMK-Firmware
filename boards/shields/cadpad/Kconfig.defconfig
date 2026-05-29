@@ -1,0 +1,6 @@
+if SHIELD_CADPAD
+
+config ZMK_KEYBOARD_NAME
+    default "CADPad"
+
+endif # SHIELD_CADPAD

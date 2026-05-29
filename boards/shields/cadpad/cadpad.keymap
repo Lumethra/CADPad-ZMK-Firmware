@@ -1,0 +1,75 @@
+// This file was generated from a template. Edit it to match your keyboard.
+// See https://zmk.dev/docs/development/hardware-integration/new-shield for more instructions.
+
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
+
+/ {
+    // Define a default keymap here.
+    // See https://zmk.dev/docs/development/hardware-integration/new-shield#default-keymap.
+    keymap {
+        compatible = "zmk,keymap";
+
+        default_layer {
+            display-name = "Onshape";
+            bindings = <
+                &kp E       &kp D       &kp LS(X)       &kp LS(I)   &kp Y           &kp A   &kp L 
+                &kp V       &kp H       &rotate_left    &kp UP      &rotate_right   &kp R   &kp G
+                &kp LS(O)   &kp I       &kp LEFT        &kp DOWN    &kp RIGHT       &kp C   &kp LS(F)
+                &kp LS(Q)   &kp B       &kp U           &kp O       &bt BT_CLR      &to 1   &none
+                &kp LCTRL   &kp SPACE   &none           &none       &none           &none   &none
+            >;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
+        };
+
+        onshape2 {
+            display-name = "Onshape 2";
+            bindings = <
+                &kp E       &kp D       &kp LS(X)       &kp LS(I)       &kp Y           &kp LS(W)       &kp LS(E)
+                &kp V       &kp H       &rotate_left    &kp UP          &rotate_right   &kp LS(LA(C))   &kp LS(F)
+                &kp LS(O)   &kp I       &kp LEFT        &kp DOWN        &kp RIGHT       &kp LS(H)       &kp LS(S)
+                &kp LS(Q)   &kp B       &kp M           &kp LS(LA(S))   &bt BT_CLR      &to 2           &none
+                &kp LCTRL   &kp SPACE   &none           &none           &none           &none           &none
+            >;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
+        };
+
+        gaming {
+            display-name = "Gaming";
+            bindings = <
+                &kp ESC     &kp GRAVE   &kp 1   &kp 2   &kp 3       &kp 4   &kp 5 
+                &kp F1      &kp TAB     &kp Q   &kp W   &kp E       &kp T   &kp Z
+                &kp F2      &kp F4      &kp A   &kp S   &kp D       &kp F   &kp LBKT
+                &kp F3      &kp LSHFT   &kp C   &kp M   &bt BT_CLR  &to 0   &none
+                &kp LCTRL   &kp SPACE   &none   &none   &none       &none   &none
+            >;
+            sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
+        };
+    };
+
+    macros {
+        rotate_left: rotate_left {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings
+                = <&kp LS(DOWN)>
+                , <&macro_wait_time 100>
+                , <&kp LS(LEFT)>
+                , <&macro_wait_time 100>
+                , <&kp LS(UP)>
+                ;
+        };
+
+        rotate_right: rotate_right {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings
+                = <&kp LS(DOWN)>
+                , <&macro_wait_time 100>
+                , <&kp LS(RIGHT)>
+                , <&macro_wait_time 100>
+                , <&kp LS(UP)>
+                ;
+        };
+    };
+};
