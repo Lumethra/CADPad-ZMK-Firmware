@@ -18,7 +18,7 @@
                 &kp V       &kp H       &rotate_left    &kp UP      &rotate_right   &kp R   &kp G
                 &kp LS(O)   &kp I       &kp LEFT        &kp DOWN    &kp RIGHT       &kp C   &kp LS(F)
                 &kp LS(Q)   &kp B       &kp U           &kp O       &bt BT_CLR      &to 1   &none
-                &kp LCTRL   &kp SPACE   &none           &none       &none           &none   &none
+                &kp LCTRL   &kp ESC     &none           &none       &none           &none   &none
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
         };
@@ -30,7 +30,7 @@
                 &kp V       &kp H       &rotate_left    &kp UP          &rotate_right   &kp LS(LA(C))   &kp LS(F)
                 &kp LS(O)   &kp I       &kp LEFT        &kp DOWN        &kp RIGHT       &kp LS(H)       &kp LS(S)
                 &kp LS(Q)   &kp B       &kp M           &kp LS(LA(S))   &bt BT_CLR      &to 2           &none
-                &kp LCTRL   &kp SPACE   &none           &none           &none           &none           &none
+                &kp LCTRL   &kp ESC     &none           &none           &none           &none           &none
             >;
             sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN &inc_dec_kp PG_UP PG_DN>;
         };
